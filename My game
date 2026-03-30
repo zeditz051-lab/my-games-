@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Games - Racing 🏎️</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: linear-gradient(to right, black, #111);
+            color: white;
+        }
+
+        header {
+            background: black;
+            padding: 20px;
+            text-align: center;
+            font-size: 30px;
+            color: cyan;
+        }
+
+        .hero {
+            background: url("https://images.unsplash.com/photo-1502877338535-766e1452684a") no-repeat center;
+            background-size: cover;
+            padding: 100px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+        }
+
+        .games {
+            padding: 30px;
+            text-align: center;
+        }
+
+        iframe {
+            border-radius: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>🏎️ MY GAMES</header>
+
+<div class="hero">
+    <h1>Drive Like a Legend</h1>
+    <p>Forza-style racing experience 🔥</p>
+</div>
+
+<div class="games">
+    <h2>Play Now</h2>
+
+    <iframe src="https://www.crazygames.com/embed/madalin-stunt-cars-2"
+            width="800" height="500">
+    </iframe>
+
+</div>
+
+</body>
+</html>
